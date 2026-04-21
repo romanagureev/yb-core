@@ -7,10 +7,10 @@ packages = []
 package-mode = false
 
 [tool.poetry.dependencies]
-python = ">=3.11,<4"
+python = ">=3.12,<4"
 vyper = "0.4.3"
 poetry = "^1"
-titanoboa = {git = "https://github.com/vyperlang/titanoboa.git", rev = "5360bbae07950ddfd44bc61fd14f656d036c0315"}
+titanoboa = "^0.2.8"
 # titanoboa = { git = "https://github.com/vyperlang/titanoboa.git", rev = "ff16d2d295b8ce60b8a45e3ced06784e8f404afb" }
 hypothesis = "^6"
 pdbpp = "^0.11.6"
@@ -21,6 +21,8 @@ ipython = "^9"
 # matplotlib = "^3"  # Only for graphs, otherwise not needed
 snekmate = "0.1.2"
 numpy = "^2"
+curve-std = {git = "https://github.com/curvefi/curve-std", rev = "e2101dc898591fb5e95b1f79e6163b2a7927bd63"}
+twocrypto-ng = {git = "https://github.com/curvefi/twocrypto-ng", rev = "c54dfae97a59a4dc071ec2b77b5dab21a6b5d6df"}
 
 [build-system]
 requires = ["poetry-core"]
